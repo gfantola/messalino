@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-13",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261213",
+  "references": {
+    "prima": [
+      "Is 61,1-2.10-11"
+    ],
+    "salmo": [
+      "Lc 1,46-50.53-54"
+    ],
+    "seconda": [
+      "1Ts 5,16-24"
+    ],
+    "acclamazione": [
+      "Lc 4,18"
+    ],
+    "vangelo": [
+      "Gv 1,6-8.19-28"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
