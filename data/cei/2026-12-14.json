@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-14",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261214",
+  "references": {
+    "prima": [
+      "Nm 24,2-7.15-17b"
+    ],
+    "salmo": [
+      "Sal 24"
+    ],
+    "acclamazione": [
+      "Sal 85,8"
+    ],
+    "vangelo": [
+      "Mt 21,23-27"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
