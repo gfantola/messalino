@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-15",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261215",
+  "references": {
+    "prima": [
+      "Sof 3,1-2.9-13"
+    ],
+    "salmo": [
+      "Sal 33"
+    ],
+    "vangelo": [
+      "Mt 21,28-32"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
