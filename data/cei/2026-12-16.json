@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261216",
+  "references": {
+    "prima": [
+      "Is 45,6b-8.18.21b-25"
+    ],
+    "salmo": [
+      "Sal 84"
+    ],
+    "acclamazione": [
+      "Is 40,9-10"
+    ],
+    "vangelo": [
+      "Lc 7,19-23"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
