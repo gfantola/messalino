@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-19",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261219",
+  "references": {
+    "prima": [
+      "Gdc 13,2-7.24-25a"
+    ],
+    "salmo": [
+      "Sal 70"
+    ],
+    "vangelo": [
+      "Lc 1,5-25"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
