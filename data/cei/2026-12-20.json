@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261220",
+  "references": {
+    "prima": [
+      "2Sam 7,1-5.8b-12.14a.16"
+    ],
+    "salmo": [
+      "Sal 88"
+    ],
+    "seconda": [
+      "Rm 16,25-27"
+    ],
+    "acclamazione": [
+      "Lc 1,38"
+    ],
+    "vangelo": [
+      "Lc 1,26-38"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
