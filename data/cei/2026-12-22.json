@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-22",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261222",
+  "references": {
+    "prima": [
+      "1Sam 1,24-28"
+    ],
+    "salmo": [
+      "1Sam 2,1.4-8"
+    ],
+    "vangelo": [
+      "Lc 1,46-55"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
