@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-25",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261225",
+  "references": {
+    "prima": [
+      "Is 9,1-6"
+    ],
+    "salmo": [
+      "Sal 95"
+    ],
+    "seconda": [
+      "Tt 2,11-14"
+    ],
+    "acclamazione": [
+      "Lc 2,10-11"
+    ],
+    "vangelo": [
+      "Lc 2,1-14"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
