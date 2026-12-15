@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-29",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20261229",
+  "references": {
+    "prima": [
+      "1Gv 2,3-11"
+    ],
+    "salmo": [
+      "Sal 95"
+    ],
+    "acclamazione": [
+      "Lc 2,32"
+    ],
+    "vangelo": [
+      "Lc 2,22-35"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
