@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-01",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270101",
+  "references": {
+    "prima": [
+      "Nm 6,22-27"
+    ],
+    "salmo": [
+      "Sal 66"
+    ],
+    "seconda": [
+      "Gal 4,4-7"
+    ],
+    "acclamazione": [
+      "Eb 1,1-2"
+    ],
+    "vangelo": [
+      "Lc 2,16-21"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
