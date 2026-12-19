@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-02",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270102",
+  "references": {
+    "prima": [
+      "1Gv 2,22-28"
+    ],
+    "salmo": [
+      "Sal 97"
+    ],
+    "acclamazione": [
+      "Eb 1,1-2"
+    ],
+    "vangelo": [
+      "Gv 1,19-28"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
