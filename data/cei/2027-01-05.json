@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-05",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270105",
+  "references": {
+    "prima": [
+      "Is 60,1-6"
+    ],
+    "salmo": [
+      "Sal 71"
+    ],
+    "seconda": [
+      "Ef 3,2-3a.5-6"
+    ],
+    "acclamazione": [
+      "Mt 2,2"
+    ],
+    "vangelo": [
+      "Mt 2,1-12"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
