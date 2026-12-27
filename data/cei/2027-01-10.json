@@ -1,0 +1,33 @@
+{
+  "date": "2027-01-10",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270110",
+  "references": {
+    "prima": [
+      "Is 55,1-11"
+    ],
+    "salmo": [
+      "Is 12,2-6"
+    ],
+    "seconda": [
+      "1Gv 5,1-9"
+    ],
+    "acclamazione": [
+      "Gv 1,29"
+    ],
+    "vangelo": [
+      "Mc 1,7-11"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "seconda",
+    "vangelo"
+  ]
+}
