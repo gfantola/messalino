@@ -1,0 +1,29 @@
+{
+  "date": "2027-01-16",
+  "source": "https://www.chiesacattolica.it/liturgia-del-giorno/?data-liturgia=20270116",
+  "references": {
+    "prima": [
+      "Eb 4,12-16"
+    ],
+    "salmo": [
+      "Sal 18"
+    ],
+    "acclamazione": [
+      "Lc 4,18"
+    ],
+    "vangelo": [
+      "Mc 2,13-17"
+    ]
+  },
+  "sections": [
+    "acclamazione",
+    "antcom",
+    "colletta",
+    "dopo",
+    "ingresso",
+    "offerte",
+    "prima",
+    "salmo",
+    "vangelo"
+  ]
+}
